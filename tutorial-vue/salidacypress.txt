@@ -1,0 +1,246 @@
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        11.2.0                                                                         │
+  │ Browser:        Electron 106 (headless)                                                        │
+  │ Node Version:   v20.19.6 (/home/alejandro/.nvm/versions/node/v20.19.6/bin/node)                │
+  │ Specs:          4 found (static-01-initial-check.cy.js, static-02-add-persona.cy.js, static-03 │
+  │                 -delete-persona.cy.js, static-04-edit-persona.cy.js)                           │
+  │ Searched:       cypress/e2e/**/*.{cy,spec}.{js,jsx,ts,tsx}                                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  static-01-initial-check.cy.js                                                   (1 of 4)
+
+
+  Initial website
+    ✓ passes (487ms)
+
+  Formulario-persona
+    ✓ Body and div (160ms)
+    ✓ All components (165ms)
+
+  Tabla persona
+    ✓ Table (144ms)
+    ✓ All components (138ms)
+
+
+  5 passing (1s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     static-01-initial-check.cy.js                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Started processing:  Compressing to 32 CRF                                                     
+  -  Finished processing: /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cyp    (0 seconds)
+                          ress/videos/static-01-initial-check.cy.js.mp4                             
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  static-02-add-persona.cy.js                                                     (2 of 4)
+
+
+  Add persona
+    Add-persona
+      ✓ Body and div (534ms)
+      1) Add persona OK
+      ✓ Add persona KO 1 (566ms)
+      ✓ Add persona KO 2 (696ms)
+      ✓ Add persona KO 3 (606ms)
+      ✓ Add persona KO 4 (291ms)
+      ✓ Add persona KO 5 (908ms)
+      ✓ Add persona KO 6 (808ms)
+
+
+  7 passing (12s)
+  1 failing
+
+  1) Add persona
+       Add-persona
+         Add persona OK:
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `div.alert-success`, but never found it.
+      at Context.eval (webpack:///./cypress/e2e/static-02-add-persona.cy.js:20:7)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     11 seconds                                                                       │
+  │ Spec Ran:     static-02-add-persona.cy.js                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cypress/screenshots/stat     (1280x720)
+     ic-02-add-persona.cy.js/Add persona -- Add-persona -- Add persona OK (failed).pn               
+     g                                                                                              
+
+
+  (Video)
+
+  -  Started processing:  Compressing to 32 CRF                                                     
+  -  Finished processing: /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cyp    (3 seconds)
+                          ress/videos/static-02-add-persona.cy.js.mp4                               
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  static-03-delete-persona.cy.js                                                  (3 of 4)
+
+
+  Delete persona
+    Delete-persona
+      ✓ Body and div (449ms)
+      1) Add persona x 2 OK + Delete persona
+
+
+  1 passing (8s)
+  1 failing
+
+  1) Delete persona
+       Delete-persona
+         Add persona x 2 OK + Delete persona:
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `div.alert-success`, but never found it.
+      at Context.eval (webpack:///./cypress/e2e/static-03-delete-persona.cy.js:20:9)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     static-03-delete-persona.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cypress/screenshots/stat     (1280x720)
+     ic-03-delete-persona.cy.js/Delete persona -- Delete-persona -- Add persona x 2 O               
+     K + Delete persona (failed).png                                                                
+
+
+  (Video)
+
+  -  Started processing:  Compressing to 32 CRF                                                     
+  -  Finished processing: /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cyp     (1 second)
+                          ress/videos/static-03-delete-persona.cy.js.mp4                            
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  static-04-edit-persona.cy.js                                                    (4 of 4)
+
+
+  Edit persona
+    Edit-persona
+      ✓ Body and div (518ms)
+      1) Add persona OK + Edit persona + save
+      2) Add persona OK + Edit persona + cancel
+
+
+  1 passing (15s)
+  2 failing
+
+  1) Edit persona
+       Edit-persona
+         Add persona OK + Edit persona + save:
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `div.alert-success`, but never found it.
+      at Context.eval (webpack:///./cypress/e2e/static-04-edit-persona.cy.js:21:9)
+
+  2) Edit persona
+       Edit-persona
+         Add persona OK + Edit persona + cancel:
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `div.alert-success`, but never found it.
+      at Context.eval (webpack:///./cypress/e2e/static-04-edit-persona.cy.js:43:9)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      2                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     14 seconds                                                                       │
+  │ Spec Ran:     static-04-edit-persona.cy.js                                                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cypress/screenshots/stat     (1280x720)
+     ic-04-edit-persona.cy.js/Edit persona -- Edit-persona -- Add persona OK + Edit p               
+     ersona + save (failed).png                                                                     
+  -  /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cypress/screenshots/stat     (1280x720)
+     ic-04-edit-persona.cy.js/Edit persona -- Edit-persona -- Add persona OK + Edit p               
+     ersona + cancel (failed).png                                                                   
+
+
+  (Video)
+
+  -  Started processing:  Compressing to 32 CRF                                                     
+  -  Finished processing: /home/alejandro/Desktop/UNI/TERCERO/PSI/P2/tutorial-vue/cyp     (1 second)
+                          ress/videos/static-04-edit-persona.cy.js.mp4                              
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  static-01-initial-check.cy.js            00:01        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  static-02-add-persona.cy.js              00:11        8        7        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  static-03-delete-persona.cy.js           00:07        2        1        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  static-04-edit-persona.cy.js             00:14        3        1        2        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✖  3 of 4 failed (75%)                      00:35       18       14        4        -        -  
+
